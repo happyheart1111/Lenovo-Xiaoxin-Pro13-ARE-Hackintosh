@@ -1,0 +1,2 @@
+# EFI contains Mach-O binaries: never touch line endings or encoding
+* -text
